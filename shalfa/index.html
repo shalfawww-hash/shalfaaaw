@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shalfaa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2>SHALFAA</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#hobi">Hobi</a></li>
+            <li><a href="#favorit">Favorit</a></li>
+            <li><a href="#dokumen">Dokumen</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+    <button id="modeBtn" class="mode-btn">🌙</button>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <img src="foto.jpeg" alt="Foto Shalfaa" class="foto">
+
+            <h1>Haiii teman temannn</h1>
+
+            <h2>Aku Shalfaa</h2>
+
+            <a href="#tentang" class="tombol">
+                Kenal Saya
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Tentang -->
+    <section id="tentang" class="tentang">
+
+        <div class="card">
+
+            <h1>Tentang Saya</h1>
+
+            <p>
+                Haiii, akuu baru belajar buat website inii, pake jepitekk jadi masih gaterlalu
+                baguss, besok kalo udah bisaa aku mau bikin yang lebih baguss. 
+            </p>
+
+
+        </div>
+
+    </section>
+    <div class="pemisah"></div>
+
+   <section id="hobi" class="hobi">
+
+    <h1>Hobi</h1>
+
+    <div class="hobi-container">
+
+        <div class="hobi-card">
+            <div class="ikon">🥘</div>
+            <h2>Memasak.</h2>
+            <p>
+                Aku suka mencoba membuat masakan yang enak,
+                soalnya aku suka makan.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAVORIT SAYA -->
+<section id="favorit" class="favorit">
+
+    <h1>Favorit Saya</h1>
+    <p class="subjudul">Beberapa hal yang aku suka </p>
+
+    <div class="favorit-container">
+
+        <div class="favorit-card">
+            <div class="favorit-icon">🎵</div>
+            <h2>Lagu</h2>
+            <p>Aku suka mendengarkan lagu tuluss.</p>
+        </div>
+
+        <div class="favorit-card">
+            <div class="favorit-icon">🍜</div>
+            <h2>Makanan</h2>
+            <p>Aku suka makanan yang asin dan pedas.</p>
+        </div>
+
+        <div class="favorit-card">
+            <div class="favorit-icon">💜</div>
+            <h2>Warna</h2>
+            <p>I LOVEEE UNGUUUU.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="dokumen" class="dokumen">
+
+    <h1>Foto-Foto sekolah</h1>
+
+    <p>foto-foto SMP dan SMK.</p>
+
+    <div class="pdf-container">
+
+        <!-- PDF 1 -->
+        <div class="pdf-card">
+            <h2>📷 SMP</h2>
+
+            <a href="jhs.pdf (2).pdf" target="_blank" class="tombol">
+                Lihat PDF 
+            </a>
+        </div>
+
+        <!-- PDF 2 -->
+        <div class="pdf-card">
+            <h2>📷 SMK</h2>
+           
+            <a href="shs.pdf.pdf" target="_blank" class="tombol">
+                Lihat PDF
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Kontak -->
+    <section id="kontak" class="kontak">
+
+        <div>
+
+            <h1>Kontak</h1>
+            <a href="https://www.instagram.com/" 
+               target="_blank"
+               class="instagram">
+                    Instagram
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Shalfaa</p>
+    </footer>
+
+    <script>
+    const modeBtn = document.getElementById("modeBtn");
+
+    modeBtn.addEventListener("click", function() {
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+            modeBtn.textContent = "☀️";
+        } else {
+            modeBtn.textContent = "🌙";
+        }
+    });
+</script>
+
+</body>
+</html>
